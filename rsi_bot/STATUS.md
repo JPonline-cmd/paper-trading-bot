@@ -2,19 +2,21 @@
 
 Compare with bot 1: [../STATUS.md](../STATUS.md)
 
-**Last update:** 29 Nov 2026, 06:42 IST  
+**Last update:** 29 Nov 2026, 14:51 IST  
 **Paper trading since:** 2026-10-26 08:30 IST  
-**Total paper equity:** Rs 105,443 on Rs 100,000 (**+5.44%**)
+**Total paper equity:** Rs 104,750 on Rs 100,000 (**+4.75%**)
 
 ## Markets
 
-- BTCUSD: price 59,193.5 | 4H trend DOWN | SHORT from 60,009.0 | RSI 41 (RSI exit armed) | equity Rs 49,640 (-0.72%) | trades 13, wins 7
-- ETHUSD: price 1,639.9 | 4H trend DOWN | SHORT from 1,670.9 | RSI 41 (RSI exit armed) | equity Rs 55,803 (+11.61%) | trades 8, wins 4
+- BTCUSD: price 58,806.5 | 4H trend DOWN | no position | RSI 29 | equity Rs 49,348 (-1.30%) | trades 14, wins 8
+- ETHUSD: price 1,626.8 | 4H trend DOWN | no position | RSI 29 | equity Rs 55,402 (+10.80%) | trades 9, wins 5
 
 ## Last 15 closed trades
 
 | Market | Side | Entry (IST) | Entry | Exit (IST) | Exit | Return % | P&L Rs |
 |---|---|---|---|---|---|---|---|
+| ETHUSD | SHORT | 2026-11-27 21:30 | 1,670.92 | 2026-11-29 12:00 | 1,652.43 | +1.01 | +552 |
+| BTCUSD | SHORT | 2026-11-27 22:00 | 60,009.00 | 2026-11-29 11:30 | 59,562.91 | +0.64 | +315 |
 | BTCUSD | SHORT | 2026-11-24 08:00 | 60,613.37 | 2026-11-26 03:00 | 60,319.06 | +0.39 | +188 |
 | BTCUSD | SHORT | 2026-11-22 12:00 | 59,004.20 | 2026-11-22 15:30 | 61,111.72 | -3.67 | -1,862 |
 | ETHUSD | SHORT | 2026-11-19 23:30 | 1,770.10 | 2026-11-21 17:30 | 1,652.53 | +6.54 | +3,368 |
@@ -28,7 +30,5 @@ Compare with bot 1: [../STATUS.md](../STATUS.md)
 | ETHUSD | SHORT | 2026-11-08 22:30 | 2,228.95 | 2026-11-11 21:30 | 2,074.56 | +6.83 | +3,314 |
 | BTCUSD | SHORT | 2026-11-05 21:00 | 76,382.72 | 2026-11-07 14:30 | 76,176.73 | +0.17 | +83 |
 | ETHUSD | SHORT | 2026-11-04 08:30 | 2,242.80 | 2026-11-04 12:00 | 2,295.81 | -2.46 | -1,226 |
-| BTCUSD | SHORT | 2026-11-04 08:30 | 76,112.77 | 2026-11-04 12:30 | 77,985.59 | -2.56 | -1,280 |
-| ETHUSD | SHORT | 2026-11-02 23:30 | 2,258.05 | 2026-11-03 18:30 | 2,282.81 | -1.20 | -603 |
 
 _Paper trading only — no real orders. Not financial advice._
