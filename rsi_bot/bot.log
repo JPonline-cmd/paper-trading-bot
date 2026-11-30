@@ -421,3 +421,7 @@
 [2026-11-30 15:15:32] Paper bot 2 (RSI exit) started (paper since 2026-10-26 08:30 IST). Markets: BTCUSD, ETHUSD. NO real orders.
 [2026-11-30 15:15:33] BTCUSD: price 59,263.5 | 4H trend DOWN | no position | RSI 36 | equity Rs 49,348 (-1.30%) | trades 14, wins 8 || ETHUSD: price 1,651.6 | 4H trend DOWN | no position | RSI 43 | equity Rs 55,402 (+10.80%) | trades 9, wins 5
 [2026-11-30 15:15:33] TOTAL paper equity Rs 104,750 on Rs 100,000 (+4.75%)
+[2026-12-01 04:49:34] Paper bot 2 (RSI exit) started (paper since 2026-10-26 08:30 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-01 04:49:35] ETHUSD: ENTER SHORT @ 1,639.17  (paper, Rs 55,402)
+[2026-12-01 04:49:35] BTCUSD: price 59,693.5 | 4H trend DOWN | no position | RSI 57 | equity Rs 49,348 (-1.30%) | trades 14, wins 8 || ETHUSD: price 1,670.1 | 4H trend DOWN | SHORT from 1,639.2 | RSI 61 | equity Rs 54,290 (+8.58%) | trades 9, wins 5
+[2026-12-01 04:49:35] TOTAL paper equity Rs 103,638 on Rs 100,000 (+3.64%)
