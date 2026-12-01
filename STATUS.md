@@ -1,18 +1,19 @@
 # Paper Bot — EMA 20/50/200 + Volume + 4H (30m)
 
-**Last update:** 01 Dec 2026, 04:48 IST  
+**Last update:** 01 Dec 2026, 17:37 IST  
 **Paper trading since:** 2026-10-24 23:13 IST  
-**Total paper equity:** Rs 100,286 on Rs 100,000 (**+0.29%**)
+**Total paper equity:** Rs 100,730 on Rs 100,000 (**+0.73%**)
 
 ## Markets
 
-- BTCUSD: price 59,717.5 | 4H trend DOWN | no position | equity Rs 48,271 (-3.46%) | trades 14, wins 8
-- ETHUSD: price 1,671.7 | 4H trend DOWN | SHORT from 1,639.2 | equity Rs 52,014 (+4.03%) | trades 9, wins 4
+- BTCUSD: price 61,250.5 | 4H trend DOWN | no position | equity Rs 48,271 (-3.46%) | trades 14, wins 8
+- ETHUSD: price 1,711.2 | 4H trend DOWN | no position | equity Rs 52,459 (+4.92%) | trades 10, wins 4
 
 ## Last 15 closed trades
 
 | Market | Side | Entry (IST) | Entry | Exit (IST) | Exit | Return % | P&L Rs |
 |---|---|---|---|---|---|---|---|
+| ETHUSD | SHORT | 2026-11-30 20:00 | 1,639.17 | 2026-12-01 07:30 | 1,658.33 | -1.27 | -674 |
 | ETHUSD | SHORT | 2026-11-27 21:30 | 1,670.92 | 2026-11-29 22:30 | 1,664.73 | +0.27 | +143 |
 | BTCUSD | SHORT | 2026-11-27 22:00 | 60,009.00 | 2026-11-29 21:30 | 59,969.49 | -0.03 | -16 |
 | BTCUSD | SHORT | 2026-11-24 08:00 | 60,613.37 | 2026-11-26 03:00 | 60,319.06 | +0.39 | +185 |
@@ -27,6 +28,5 @@
 | ETHUSD | SHORT | 2026-11-08 22:30 | 2,228.95 | 2026-11-11 23:30 | 2,090.67 | +6.10 | +2,952 |
 | BTCUSD | SHORT | 2026-11-10 09:00 | 74,619.57 | 2026-11-11 23:00 | 74,458.89 | +0.12 | +56 |
 | BTCUSD | SHORT | 2026-11-05 21:00 | 76,382.72 | 2026-11-08 17:30 | 75,964.69 | +0.45 | +216 |
-| ETHUSD | SHORT | 2026-11-04 08:30 | 2,242.80 | 2026-11-04 12:00 | 2,295.81 | -2.46 | -1,221 |
 
 _Paper trading only — no real orders. Not financial advice._
