@@ -1,13 +1,13 @@
 # Paper Bot — EMA 20/50/200 + Volume + 4H (30m)
 
-**Last update:** 02 Dec 2026, 16:44 IST  
+**Last update:** 03 Dec 2026, 19:17 IST  
 **Paper trading since:** 2026-10-24 23:13 IST  
 **Total paper equity:** Rs 100,730 on Rs 100,000 (**+0.73%**)
 
 ## Markets
 
-- BTCUSD: price 59,765.5 | 4H trend DOWN | no position | equity Rs 48,271 (-3.46%) | trades 14, wins 8
-- ETHUSD: price 1,671.2 | 4H trend DOWN | no position | equity Rs 52,459 (+4.92%) | trades 10, wins 4
+- BTCUSD: price 52,016.0 | 4H trend DOWN | no position | equity Rs 48,271 (-3.46%) | trades 14, wins 8
+- ETHUSD: price 1,541.6 | 4H trend DOWN | no position | equity Rs 52,459 (+4.92%) | trades 10, wins 4
 
 ## Last 15 closed trades
 
