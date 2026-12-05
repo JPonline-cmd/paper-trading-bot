@@ -2,14 +2,14 @@
 
 Compare with bot 1: [../STATUS.md](../STATUS.md) | bot 2: [../rsi_bot/STATUS.md](../rsi_bot/STATUS.md)
 
-**Last update:** 05 Dec 2026, 19:12 IST  
+**Last update:** 06 Dec 2026, 03:02 IST  
 **Paper trading since:** 2026-10-27 17:27 IST  
 **Total paper equity:** Rs 68,167 on Rs 100,000 (**-31.83%**)
 
 ## Markets
 
-- BTCUSD: price 42,045.0 | EMA9 41,754.2 | VWAP 43,770.5 | bias DOWN | no position | equity Rs 34,449 (-31.10%) | trades 91, wins 17 | today 3/3 trades, 2 losses
-- ETHUSD: price 1,287.5 | EMA9 1,284.4 | VWAP 1,367.3 | bias DOWN | no position | equity Rs 33,718 (-32.56%) | trades 92, wins 17 | today 2/3 trades, 2 losses
+- BTCUSD: price 43,792.5 | EMA9 43,427.9 | VWAP 43,531.9 | bias MIXED | no position | equity Rs 34,449 (-31.10%) | trades 91, wins 17 | today 3/3 trades, 2 losses
+- ETHUSD: price 1,343.0 | EMA9 1,329.4 | VWAP 1,345.1 | bias DOWN | no position | equity Rs 33,718 (-32.56%) | trades 92, wins 17 | today 2/3 trades, 2 losses
 
 ## Last 15 exits
 
