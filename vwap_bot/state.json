@@ -14,12 +14,12 @@
       "day": "2026-12-05",
       "trades_today": 3,
       "losses_today": 2,
-      "last_bar": 1796444700,
+      "last_bar": 1796477700,
       "trades": 91,
       "wins": 17
     },
     "ETHUSD": {
-      "equity": 33979.48383680292,
+      "equity": 33718.312435130116,
       "pos": 0,
       "notional": 0.0,
       "entry": null,
@@ -29,10 +29,10 @@
       "tp1_done": false,
       "trade_pnl": 0.0,
       "day": "2026-12-05",
-      "trades_today": 1,
-      "losses_today": 1,
-      "last_bar": 1796444700,
-      "trades": 91,
+      "trades_today": 2,
+      "losses_today": 2,
+      "last_bar": 1796477700,
+      "trades": 92,
       "wins": 17
     }
   }
