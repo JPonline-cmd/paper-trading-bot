@@ -809,3 +809,15 @@
 [2026-12-06 08:11:36] BTCUSD: ENTER LONG @ 43,720.74  stop 43,535.72  target 44,090.78  size 2.36x (paper, Rs 34,449)
 [2026-12-06 08:11:36] BTCUSD: price 43,747.0 | EMA9 43,617.4 | VWAP 43,416.4 | bias UP | LONG from 43,720.7, stop 43,535.7, target 44,090.8 | equity Rs 34,400 (-31.20%) | trades 91, wins 17 | today 1/3 trades, 0 losses || ETHUSD: price 1,365.8 | EMA9 1,359.0 | VWAP 1,348.0 | bias UP | no position | equity Rs 33,718 (-32.56%) | trades 92, wins 17 | today 0/3 trades, 0 losses
 [2026-12-06 08:11:36] TOTAL paper equity Rs 68,118 on Rs 100,000 (-31.88%)
+[2026-12-06 16:25:17] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-06 16:25:17] BTCUSD: EXIT LONG @ 43,646.27  (Rs -220)  equity Rs 34,229  [close below EMA9]
+[2026-12-06 16:25:17] BTCUSD: ENTER LONG @ 44,131.32  stop 43,579.70  target 45,234.57  size 0.80x (paper, Rs 34,229)
+[2026-12-06 16:25:17] BTCUSD: EXIT LONG @ 44,081.68  (Rs -58)  equity Rs 34,171  [close below EMA9]
+[2026-12-06 16:25:17] ETHUSD: ENTER LONG @ 1,386.68  stop 1,364.67  target 1,430.70  size 0.63x (paper, Rs 33,718)
+[2026-12-06 16:25:17] ETHUSD: EXIT LONG @ 1,389.22  (Rs +18)  equity Rs 33,736  [close below EMA9]
+[2026-12-06 16:25:17] ETHUSD: ENTER LONG @ 1,393.98  stop 1,388.21  target 1,405.53  size 2.41x (paper, Rs 33,736)
+[2026-12-06 16:25:17] ETHUSD: EXIT LONG @ 1,387.93  (Rs -435)  equity Rs 33,301  [stop loss]
+[2026-12-06 16:25:17] ETHUSD: ENTER LONG @ 1,391.48  stop 1,385.81  target 1,402.82  size 2.45x (paper, Rs 33,301)
+[2026-12-06 16:25:17] ETHUSD: EXIT LONG @ 1,387.47  (Rs -317)  equity Rs 32,984  [close below EMA9]
+[2026-12-06 16:25:17] BTCUSD: price 44,849.5 | EMA9 44,783.1 | VWAP 44,054.4 | bias UP | no position | equity Rs 34,171 (-31.66%) | trades 93, wins 17 | today 2/3 trades, 2 losses || ETHUSD: price 1,411.0 | EMA9 1,410.4 | VWAP 1,389.6 | bias UP | no position | equity Rs 32,984 (-34.03%) | trades 95, wins 18 | today 3/3 trades, 2 losses
+[2026-12-06 16:25:17] TOTAL paper equity Rs 67,155 on Rs 100,000 (-32.85%)
