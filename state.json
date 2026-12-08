@@ -3,10 +3,10 @@
   "markets": {
     "BTCUSD": {
       "equity": 48271.47600925011,
-      "pos": 0,
-      "entry": null,
-      "entry_time": null,
-      "last_bar": 1796704200,
+      "pos": -1,
+      "entry": 46348.7284,
+      "entry_time": 1796745600,
+      "last_bar": 1796747400,
       "trades": 14,
       "wins": 8
     },
@@ -15,7 +15,7 @@
       "pos": 0,
       "entry": null,
       "entry_time": null,
-      "last_bar": 1796704200,
+      "last_bar": 1796747400,
       "trades": 10,
       "wins": 4
     }
