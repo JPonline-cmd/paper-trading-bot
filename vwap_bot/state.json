@@ -2,7 +2,7 @@
   "started": "2026-10-27 17:27",
   "markets": {
     "BTCUSD": {
-      "equity": 34581.61413206091,
+      "equity": 34207.35148686586,
       "pos": 0,
       "notional": 0.0,
       "entry": null,
@@ -11,15 +11,15 @@
       "tp": null,
       "tp1_done": false,
       "trade_pnl": 0.0,
-      "day": "2026-12-07",
-      "trades_today": 3,
-      "losses_today": 1,
-      "last_bar": 1796685300,
-      "trades": 96,
+      "day": "2026-12-08",
+      "trades_today": 2,
+      "losses_today": 2,
+      "last_bar": 1796717700,
+      "trades": 98,
       "wins": 19
     },
     "ETHUSD": {
-      "equity": 32254.721260365124,
+      "equity": 31585.02475830323,
       "pos": 0,
       "notional": 0.0,
       "entry": null,
@@ -28,11 +28,11 @@
       "tp": null,
       "tp1_done": false,
       "trade_pnl": 0.0,
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "trades_today": 2,
       "losses_today": 2,
-      "last_bar": 1796685300,
-      "trades": 97,
+      "last_bar": 1796717700,
+      "trades": 99,
       "wins": 18
     }
   }

@@ -2,19 +2,23 @@
 
 Compare with bot 1: [../STATUS.md](../STATUS.md) | bot 2: [../rsi_bot/STATUS.md](../rsi_bot/STATUS.md)
 
-**Last update:** 08 Dec 2026, 04:53 IST  
+**Last update:** 08 Dec 2026, 13:54 IST  
 **Paper trading since:** 2026-10-27 17:27 IST  
-**Total paper equity:** Rs 66,836 on Rs 100,000 (**-33.16%**)
+**Total paper equity:** Rs 65,792 on Rs 100,000 (**-34.21%**)
 
 ## Markets
 
-- BTCUSD: price 47,951.0 | EMA9 47,794.4 | VWAP 47,409.8 | bias UP | no position | equity Rs 34,582 (-30.84%) | trades 96, wins 19 | today 3/3 trades, 1 losses
-- ETHUSD: price 1,458.2 | EMA9 1,455.8 | VWAP 1,469.6 | bias DOWN | no position | equity Rs 32,255 (-35.49%) | trades 97, wins 18 | today 2/3 trades, 2 losses
+- BTCUSD: price 47,480.0 | EMA9 47,559.3 | VWAP 47,210.3 | bias UP | no position | equity Rs 34,207 (-31.59%) | trades 98, wins 19 | today 2/3 trades, 2 losses
+- ETHUSD: price 1,438.8 | EMA9 1,441.0 | VWAP 1,440.0 | bias UP | no position | equity Rs 31,585 (-36.83%) | trades 99, wins 18 | today 2/3 trades, 2 losses
 
 ## Last 15 exits
 
 | Market | Side | Entry (IST) | Entry | Exit (IST) | Exit | Portion | P&L Rs | Reason |
 |---|---|---|---|---|---|---|---|---|
+| ETHUSD | SHORT | 2026-12-08 06:55 | 1,432.61 | 2026-12-08 07:00 | 1,436.79 | FULL | -266 | close above EMA9 |
+| ETHUSD | SHORT | 2026-12-08 06:35 | 1,430.76 | 2026-12-08 06:40 | 1,437.91 | FULL | -403 | stop loss |
+| BTCUSD | LONG | 2026-12-08 11:20 | 47,594.02 | 2026-12-08 12:40 | 47,471.00 | FULL | -144 | close below EMA9 |
+| BTCUSD | LONG | 2026-12-08 10:50 | 47,399.98 | 2026-12-08 11:00 | 47,280.04 | FULL | -230 | close below EMA9 |
 | ETHUSD | LONG | 2026-12-07 09:40 | 1,471.59 | 2026-12-07 09:45 | 1,466.11 | FULL | -332 | close below EMA9 |
 | ETHUSD | LONG | 2026-12-07 08:50 | 1,469.29 | 2026-12-07 08:55 | 1,460.38 | FULL | -397 | stop loss |
 | BTCUSD | LONG | 2026-12-07 11:35 | 47,934.58 | 2026-12-07 12:30 | 48,079.38 | FULL | +105 | close below EMA9 |
@@ -26,9 +30,5 @@ Compare with bot 1: [../STATUS.md](../STATUS.md) | bot 2: [../rsi_bot/STATUS.md]
 | ETHUSD | LONG | 2026-12-06 08:40 | 1,386.68 | 2026-12-06 09:25 | 1,389.22 | FULL | +18 | close below EMA9 |
 | BTCUSD | LONG | 2026-12-06 08:40 | 44,131.32 | 2026-12-06 09:25 | 44,081.68 | FULL | -58 | close below EMA9 |
 | BTCUSD | LONG | 2026-12-06 08:05 | 43,720.74 | 2026-12-06 08:35 | 43,646.27 | FULL | -220 | close below EMA9 |
-| ETHUSD | LONG | 2026-12-05 10:50 | 1,414.03 | 2026-12-05 11:05 | 1,407.62 | FULL | -261 | close below EMA9 |
-| ETHUSD | SHORT | 2026-12-05 08:15 | 1,368.88 | 2026-12-05 08:25 | 1,390.12 | FULL | -370 | stop loss |
-| BTCUSD | SHORT | 2026-12-05 08:10 | 43,672.26 | 2026-12-05 08:25 | 44,176.41 | FULL | -385 | stop loss |
-| BTCUSD | SHORT | 2026-12-05 07:00 | 44,111.68 | 2026-12-05 07:40 | 43,909.78 | FULL | +86 | close above EMA9 |
 
 _Paper trading only — no real orders. Not financial advice._
