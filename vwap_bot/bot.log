@@ -896,3 +896,18 @@
 [2026-12-11 06:54:29] ETHUSD: EXIT SHORT @ 1,454.44  (Rs -164)  equity Rs 31,270  [close above EMA9]
 [2026-12-11 06:54:29] BTCUSD: price 47,247.0 | EMA9 47,239.8 | VWAP 47,106.4 | bias UP | no position | equity Rs 33,906 (-32.19%) | trades 104, wins 21 | today 0/3 trades, 0 losses || ETHUSD: price 1,459.5 | EMA9 1,459.5 | VWAP 1,454.4 | bias UP | no position | equity Rs 31,270 (-37.46%) | trades 105, wins 20 | today 0/3 trades, 0 losses
 [2026-12-11 06:54:29] TOTAL paper equity Rs 65,176 on Rs 100,000 (-34.82%)
+[2026-12-11 22:20:37] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-11 22:20:37] BTCUSD: ENTER SHORT @ 46,662.67  stop 46,768.37  target 46,451.25  size 3.00x (paper, Rs 33,906)
+[2026-12-11 22:20:37] BTCUSD: EXIT SHORT @ 46,777.73  (Rs -353)  equity Rs 33,554  [stop loss]
+[2026-12-11 22:20:37] BTCUSD: ENTER SHORT @ 46,673.66  stop 46,851.91  target 46,317.16  size 2.62x (paper, Rs 33,554)
+[2026-12-11 22:20:37] BTCUSD: EXIT SHORT @ 46,614.32  (Rs +24)  equity Rs 33,577  [close above EMA9]
+[2026-12-11 22:20:37] BTCUSD: ENTER SHORT @ 46,022.29  stop 46,662.32  target 44,742.24  size 0.72x (paper, Rs 33,577)
+[2026-12-11 22:20:37] BTCUSD: EXIT SHORT @ 46,225.24  (Rs -131)  equity Rs 33,447  [close above EMA9]
+[2026-12-11 22:20:38] ETHUSD: ENTER SHORT @ 1,447.51  stop 1,451.08  target 1,440.38  size 3.00x (paper, Rs 31,270)
+[2026-12-11 22:20:38] ETHUSD: EXIT PARTIAL SHORT @ 1,440.67  (Rs +175)  equity Rs 31,445  [2R target (50%)]
+[2026-12-11 22:20:38] ETHUSD: EXIT SHORT @ 1,446.14  (Rs -2)  equity Rs 31,442  [close above EMA9]
+[2026-12-11 22:20:38] ETHUSD: ENTER LONG @ 1,456.84  stop 1,452.22  target 1,466.08  size 3.00x (paper, Rs 31,442)
+[2026-12-11 22:20:38] ETHUSD: EXIT PARTIAL LONG @ 1,465.78  (Rs +242)  equity Rs 31,684  [2R target (50%)]
+[2026-12-11 22:20:38] ETHUSD: EXIT LONG @ 1,459.21  (Rs +29)  equity Rs 31,714  [close below EMA9]
+[2026-12-11 22:20:38] BTCUSD: price 46,492.0 | EMA9 46,600.3 | VWAP 46,570.3 | bias MIXED | no position | equity Rs 33,447 (-33.11%) | trades 107, wins 22 | today 3/3 trades, 2 losses || ETHUSD: price 1,433.5 | EMA9 1,438.7 | VWAP 1,443.0 | bias DOWN | no position | equity Rs 31,714 (-36.57%) | trades 107, wins 22 | today 2/3 trades, 0 losses
+[2026-12-11 22:20:38] TOTAL paper equity Rs 65,161 on Rs 100,000 (-34.84%)
