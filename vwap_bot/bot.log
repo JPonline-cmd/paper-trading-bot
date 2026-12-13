@@ -924,3 +924,6 @@
 [2026-12-12 13:59:24] ETHUSD: EXIT LONG @ 1,460.71  (Rs -60)  equity Rs 31,090  [close below EMA9]
 [2026-12-12 13:59:24] BTCUSD: price 47,500.5 | EMA9 47,484.8 | VWAP 47,466.2 | bias UP | no position | equity Rs 33,084 (-33.83%) | trades 109, wins 22 | today 2/3 trades, 2 losses || ETHUSD: price 1,460.8 | EMA9 1,460.0 | VWAP 1,458.0 | bias UP | no position | equity Rs 31,090 (-37.82%) | trades 110, wins 22 | today 2/3 trades, 2 losses
 [2026-12-12 13:59:24] TOTAL paper equity Rs 64,174 on Rs 100,000 (-35.83%)
+[2026-12-13 05:58:01] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-13 05:58:02] BTCUSD: price 47,683.0 | EMA9 47,649.2 | VWAP 47,681.0 | bias MIXED | no position | equity Rs 33,084 (-33.83%) | trades 109, wins 22 | today 0/3 trades, 0 losses || ETHUSD: price 1,461.6 | EMA9 1,459.7 | VWAP 1,460.8 | bias MIXED | no position | equity Rs 31,090 (-37.82%) | trades 110, wins 22 | today 0/3 trades, 0 losses
+[2026-12-13 05:58:02] TOTAL paper equity Rs 64,174 on Rs 100,000 (-35.83%)
