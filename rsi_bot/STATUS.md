@@ -2,19 +2,20 @@
 
 Compare with bot 1: [../STATUS.md](../STATUS.md)
 
-**Last update:** 15 Dec 2026, 17:27 IST  
+**Last update:** 16 Dec 2026, 11:22 IST  
 **Paper trading since:** 2026-10-26 08:30 IST  
-**Total paper equity:** Rs 104,505 on Rs 100,000 (**+4.51%**)
+**Total paper equity:** Rs 103,886 on Rs 100,000 (**+3.89%**)
 
 ## Markets
 
-- BTCUSD: price 45,331.0 | 4H trend DOWN | no position | RSI 55 | equity Rs 47,854 (-4.29%) | trades 15, wins 8
-- ETHUSD: price 1,385.8 | 4H trend DOWN | SHORT from 1,460.7 | RSI 49 (RSI exit armed) | equity Rs 56,652 (+13.30%) | trades 11, wins 5
+- BTCUSD: price 44,744.5 | 4H trend DOWN | no position | RSI 51 | equity Rs 47,854 (-4.29%) | trades 15, wins 8
+- ETHUSD: price 1,405.3 | 4H trend DOWN | no position | RSI 60 | equity Rs 56,033 (+12.07%) | trades 12, wins 6
 
 ## Last 15 closed trades
 
 | Market | Side | Entry (IST) | Entry | Exit (IST) | Exit | Return % | P&L Rs |
 |---|---|---|---|---|---|---|---|
+| ETHUSD | SHORT | 2026-12-14 15:30 | 1,460.71 | 2026-12-15 19:00 | 1,402.83 | +3.86 | +2,084 |
 | ETHUSD | SHORT | 2026-12-14 07:30 | 1,457.66 | 2026-12-14 08:00 | 1,476.20 | -1.37 | -750 |
 | BTCUSD | SHORT | 2026-12-08 21:30 | 46,348.73 | 2026-12-09 02:00 | 47,705.54 | -3.03 | -1,494 |
 | ETHUSD | SHORT | 2026-11-30 20:00 | 1,639.17 | 2026-12-01 07:30 | 1,658.33 | -1.27 | -703 |
@@ -29,6 +30,5 @@ Compare with bot 1: [../STATUS.md](../STATUS.md)
 | ETHUSD | SHORT | 2026-11-17 16:00 | 1,793.39 | 2026-11-18 15:00 | 1,813.26 | -1.21 | -626 |
 | BTCUSD | SHORT | 2026-11-17 21:30 | 64,070.68 | 2026-11-18 12:30 | 64,591.92 | -0.91 | -443 |
 | BTCUSD | SHORT | 2026-11-17 12:00 | 64,544.59 | 2026-11-17 20:30 | 64,994.50 | -0.80 | -390 |
-| BTCUSD | SHORT | 2026-11-10 09:00 | 74,619.57 | 2026-11-11 22:00 | 74,294.86 | +0.34 | +163 |
 
 _Paper trading only — no real orders. Not financial advice._
