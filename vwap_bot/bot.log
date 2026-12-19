@@ -1048,3 +1048,16 @@
 [2026-12-19 06:57:20] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
 [2026-12-19 06:57:21] BTCUSD: price 46,331.5 | EMA9 46,225.2 | VWAP 46,154.1 | bias UP | no position | equity Rs 32,292 (-35.42%) | trades 124, wins 27 | today 0/3 trades, 0 losses || ETHUSD: price 1,549.0 | EMA9 1,543.5 | VWAP 1,541.8 | bias UP | no position | equity Rs 30,759 (-38.48%) | trades 125, wins 27 | today 0/3 trades, 0 losses
 [2026-12-19 06:57:21] TOTAL paper equity Rs 63,051 on Rs 100,000 (-36.95%)
+[2026-12-19 12:18:40] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-19 12:18:41] BTCUSD: ENTER LONG @ 46,797.86  stop 46,186.40  target 48,020.78  size 0.77x (paper, Rs 32,292)
+[2026-12-19 12:18:41] BTCUSD: EXIT LONG @ 46,912.62  (Rs +36)  equity Rs 32,328  [close below EMA9]
+[2026-12-19 12:18:41] BTCUSD: ENTER LONG @ 46,991.90  stop 46,876.55  target 47,222.59  size 3.00x (paper, Rs 32,328)
+[2026-12-19 12:18:41] BTCUSD: EXIT LONG @ 46,930.61  (Rs -223)  equity Rs 32,104  [close below EMA9]
+[2026-12-19 12:18:41] BTCUSD: ENTER LONG @ 46,984.39  stop 46,896.04  target 47,161.10  size 3.00x (paper, Rs 32,104)
+[2026-12-19 12:18:41] BTCUSD: EXIT LONG @ 46,886.66  (Rs -297)  equity Rs 31,808  [stop loss]
+[2026-12-19 12:18:41] ETHUSD: ENTER LONG @ 1,556.31  stop 1,543.83  target 1,581.28  size 1.25x (paper, Rs 30,759)
+[2026-12-19 12:18:41] ETHUSD: EXIT LONG @ 1,556.79  (Rs -27)  equity Rs 30,732  [close below EMA9]
+[2026-12-19 12:18:41] ETHUSD: ENTER LONG @ 1,561.76  stop 1,553.72  target 1,577.84  size 1.94x (paper, Rs 30,732)
+[2026-12-19 12:18:41] ETHUSD: EXIT LONG @ 1,557.34  (Rs -229)  equity Rs 30,503  [close below EMA9]
+[2026-12-19 12:18:41] BTCUSD: price 47,003.5 | EMA9 46,993.1 | VWAP 46,825.9 | bias UP | no position | equity Rs 31,808 (-36.38%) | trades 127, wins 28 | today 3/3 trades, 2 losses || ETHUSD: price 1,564.5 | EMA9 1,564.7 | VWAP 1,557.2 | bias UP | no position | equity Rs 30,503 (-38.99%) | trades 127, wins 27 | today 2/3 trades, 2 losses
+[2026-12-19 12:18:41] TOTAL paper equity Rs 62,311 on Rs 100,000 (-37.69%)
