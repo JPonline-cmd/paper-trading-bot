@@ -2,12 +2,12 @@
   "started": "2026-10-26 08:30",
   "markets": {
     "BTCUSD": {
-      "equity": 47853.582365626615,
+      "equity": 46083.399220016094,
       "pos": 0,
       "entry": null,
       "entry_time": null,
-      "last_bar": 1797948000,
-      "trades": 15,
+      "last_bar": 1797969600,
+      "trades": 16,
       "wins": 8,
       "armed": false
     },
@@ -16,7 +16,7 @@
       "pos": 0,
       "entry": null,
       "entry_time": null,
-      "last_bar": 1797948000,
+      "last_bar": 1797969600,
       "trades": 12,
       "wins": 6,
       "armed": false
