@@ -1127,3 +1127,14 @@
 [2026-12-22 09:09:03] ETHUSD: EXIT PARTIAL LONG @ 1,496.63  (Rs +193)  equity Rs 29,686  [2R target (50%)]
 [2026-12-22 09:09:03] BTCUSD: price 45,731.0 | EMA9 45,559.7 | VWAP 45,283.5 | bias UP | LONG from 45,302.6, stop 44,979.0, target 45,949.7 | equity Rs 30,880 (-38.24%) | trades 131, wins 28 | today 1/3 trades, 0 losses || ETHUSD: price 1,507.8 | EMA9 1,505.1 | VWAP 1,496.4 | bias UP | LONG from 1,488.6, stop 1,488.6 | equity Rs 30,200 (-39.60%) | trades 133, wins 28 | today 2/3 trades, 1 losses
 [2026-12-22 09:09:03] TOTAL paper equity Rs 61,081 on Rs 100,000 (-38.92%)
+[2026-12-22 16:18:11] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-22 16:18:12] BTCUSD: EXIT LONG @ 45,748.35  (Rs +378)  equity Rs 30,905  [close below EMA9]
+[2026-12-22 16:18:12] BTCUSD: ENTER SHORT @ 44,769.54  stop 44,942.46  target 44,423.71  size 2.59x (paper, Rs 30,905)
+[2026-12-22 16:18:12] BTCUSD: EXIT SHORT @ 44,839.47  (Rs -205)  equity Rs 30,700  [close above EMA9]
+[2026-12-22 16:18:12] BTCUSD: ENTER LONG @ 45,613.12  stop 45,398.29  target 46,042.78  size 2.12x (paper, Rs 30,700)
+[2026-12-22 16:18:12] ETHUSD: EXIT LONG @ 1,504.75  (Rs +434)  equity Rs 30,120  [close below EMA9]
+[2026-12-22 16:18:12] ETHUSD: ENTER SHORT @ 1,489.00  stop 1,493.65  target 1,479.71  size 3.00x (paper, Rs 30,120)
+[2026-12-22 16:18:12] ETHUSD: EXIT PARTIAL SHORT @ 1,480.01  (Rs +228)  equity Rs 30,348  [2R target (50%)]
+[2026-12-22 16:18:12] ETHUSD: EXIT SHORT @ 1,466.29  (Rs +644)  equity Rs 30,992  [close above EMA9]
+[2026-12-22 16:18:12] BTCUSD: price 45,630.0 | EMA9 45,477.6 | VWAP 45,270.4 | bias UP | LONG from 45,613.1, stop 45,398.3, target 46,042.8 | equity Rs 30,646 (-38.71%) | trades 133, wins 29 | today 3/3 trades, 1 losses || ETHUSD: price 1,476.8 | EMA9 1,471.9 | VWAP 1,476.5 | bias DOWN | no position | equity Rs 30,992 (-38.02%) | trades 135, wins 30 | today 3/3 trades, 1 losses
+[2026-12-22 16:18:12] TOTAL paper equity Rs 61,638 on Rs 100,000 (-38.36%)
