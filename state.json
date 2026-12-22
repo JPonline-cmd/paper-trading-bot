@@ -2,12 +2,12 @@
   "started": "2026-10-24 23:13",
   "markets": {
     "BTCUSD": {
-      "equity": 46810.10729751839,
+      "equity": 45078.52402023783,
       "pos": 0,
       "entry": null,
       "entry_time": null,
-      "last_bar": 1797948000,
-      "trades": 15,
+      "last_bar": 1797969600,
+      "trades": 16,
       "wins": 8
     },
     "ETHUSD": {
@@ -15,7 +15,7 @@
       "pos": 0,
       "entry": null,
       "entry_time": null,
-      "last_bar": 1797948000,
+      "last_bar": 1797969600,
       "trades": 12,
       "wins": 5
     }
