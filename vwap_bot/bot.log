@@ -1173,3 +1173,14 @@
 [2026-12-24 07:23:12] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
 [2026-12-24 07:23:13] BTCUSD: price 47,130.0 | EMA9 47,097.5 | VWAP 47,064.5 | bias UP | no position | equity Rs 30,526 (-38.95%) | trades 137, wins 30 | today 0/3 trades, 0 losses || ETHUSD: price 1,531.0 | EMA9 1,528.7 | VWAP 1,527.7 | bias UP | no position | equity Rs 30,587 (-38.83%) | trades 138, wins 31 | today 0/3 trades, 0 losses
 [2026-12-24 07:23:13] TOTAL paper equity Rs 61,113 on Rs 100,000 (-38.89%)
+[2026-12-24 13:35:14] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-24 13:35:14] BTCUSD: ENTER LONG @ 47,236.95  stop 47,077.95  target 47,554.94  size 2.97x (paper, Rs 30,526)
+[2026-12-24 13:35:14] BTCUSD: EXIT LONG @ 47,137.07  (Rs -282)  equity Rs 30,243  [close below EMA9]
+[2026-12-24 13:35:14] BTCUSD: ENTER LONG @ 47,261.95  stop 47,116.43  target 47,552.99  size 3.00x (paper, Rs 30,243)
+[2026-12-24 13:35:14] BTCUSD: EXIT LONG @ 47,166.56  (Rs -274)  equity Rs 29,969  [close below EMA9]
+[2026-12-24 13:35:15] ETHUSD: ENTER LONG @ 1,535.26  stop 1,528.59  target 1,548.60  size 2.30x (paper, Rs 30,587)
+[2026-12-24 13:35:15] ETHUSD: EXIT LONG @ 1,532.49  (Rs -197)  equity Rs 30,390  [close below EMA9]
+[2026-12-24 13:35:15] ETHUSD: ENTER LONG @ 1,533.91  stop 1,530.08  target 1,541.55  size 3.00x (paper, Rs 30,390)
+[2026-12-24 13:35:15] ETHUSD: EXIT LONG @ 1,529.78  (Rs -337)  equity Rs 30,054  [stop loss]
+[2026-12-24 13:35:15] BTCUSD: price 47,938.0 | EMA9 47,814.7 | VWAP 47,479.2 | bias UP | no position | equity Rs 29,969 (-40.06%) | trades 139, wins 30 | today 2/3 trades, 2 losses || ETHUSD: price 1,557.5 | EMA9 1,551.6 | VWAP 1,538.7 | bias UP | no position | equity Rs 30,054 (-39.89%) | trades 140, wins 31 | today 2/3 trades, 2 losses
+[2026-12-24 13:35:15] TOTAL paper equity Rs 60,023 on Rs 100,000 (-39.98%)
