@@ -1187,3 +1187,6 @@
 [2026-12-24 21:08:46] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
 [2026-12-24 21:08:46] BTCUSD: price 49,283.0 | EMA9 49,314.8 | VWAP 48,313.5 | bias UP | no position | equity Rs 29,969 (-40.06%) | trades 139, wins 30 | today 2/3 trades, 2 losses || ETHUSD: price 1,580.0 | EMA9 1,584.6 | VWAP 1,562.2 | bias UP | no position | equity Rs 30,054 (-39.89%) | trades 140, wins 31 | today 2/3 trades, 2 losses
 [2026-12-24 21:08:46] TOTAL paper equity Rs 60,023 on Rs 100,000 (-39.98%)
+[2026-12-25 02:21:41] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-25 02:21:42] BTCUSD: price 48,359.5 | EMA9 48,365.5 | VWAP 48,611.0 | bias DOWN | no position | equity Rs 29,969 (-40.06%) | trades 139, wins 30 | today 2/3 trades, 2 losses || ETHUSD: price 1,541.5 | EMA9 1,538.7 | VWAP 1,562.4 | bias DOWN | no position | equity Rs 30,054 (-39.89%) | trades 140, wins 31 | today 2/3 trades, 2 losses
+[2026-12-25 02:21:42] TOTAL paper equity Rs 60,023 on Rs 100,000 (-39.98%)
