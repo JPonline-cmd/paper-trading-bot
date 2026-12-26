@@ -1228,3 +1228,7 @@
 [2026-12-26 12:00:54] ETHUSD: ENTER SHORT @ 1,557.89  stop 1,560.48  target 1,552.71  size 3.00x (paper, Rs 29,558)
 [2026-12-26 12:00:54] BTCUSD: price 48,916.5 | EMA9 48,948.4 | VWAP 49,276.1 | bias DOWN | no position | equity Rs 29,614 (-40.77%) | trades 144, wins 31 | today 3/3 trades, 2 losses || ETHUSD: price 1,557.2 | EMA9 1,558.8 | VWAP 1,568.9 | bias DOWN | SHORT from 1,557.9, stop 1,560.5, target 1,552.7 | equity Rs 29,488 (-41.02%) | trades 144, wins 32 | today 3/3 trades, 1 losses
 [2026-12-26 12:00:54] TOTAL paper equity Rs 59,102 on Rs 100,000 (-40.90%)
+[2026-12-26 19:08:38] Paper bot 3 (9EMA+VWAP, 5m) started (paper since 2026-10-27 17:27 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2026-12-26 19:08:39] ETHUSD: EXIT SHORT @ 1,558.71  (Rs -136)  equity Rs 29,423  [close above EMA9]
+[2026-12-26 19:08:39] BTCUSD: price 49,359.5 | EMA9 49,327.0 | VWAP 49,186.4 | bias UP | no position | equity Rs 29,614 (-40.77%) | trades 144, wins 31 | today 3/3 trades, 2 losses || ETHUSD: price 1,576.3 | EMA9 1,576.2 | VWAP 1,568.6 | bias UP | no position | equity Rs 29,423 (-41.15%) | trades 145, wins 32 | today 3/3 trades, 2 losses
+[2026-12-26 19:08:39] TOTAL paper equity Rs 59,036 on Rs 100,000 (-40.96%)
