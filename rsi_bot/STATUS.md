@@ -2,14 +2,14 @@
 
 Compare with bot 1: [../STATUS.md](../STATUS.md)
 
-**Last update:** 30 Dec 2026, 22:26 IST  
+**Last update:** 31 Dec 2026, 04:14 IST  
 **Paper trading since:** 2026-10-26 08:30 IST  
 **Total paper equity:** Rs 102,116 on Rs 100,000 (**+2.12%**)
 
 ## Markets
 
-- BTCUSD: price 48,678.0 | 4H trend SIDEWAYS | no position | RSI 55 | equity Rs 46,083 (-7.83%) | trades 16, wins 8
-- ETHUSD: price 1,570.7 | 4H trend SIDEWAYS | no position | RSI 53 | equity Rs 56,033 (+12.07%) | trades 12, wins 6
+- BTCUSD: price 49,776.0 | 4H trend SIDEWAYS | no position | RSI 71 | equity Rs 46,083 (-7.83%) | trades 16, wins 8
+- ETHUSD: price 1,585.0 | 4H trend SIDEWAYS | no position | RSI 62 | equity Rs 56,033 (+12.07%) | trades 12, wins 6
 
 ## Last 15 closed trades
 
