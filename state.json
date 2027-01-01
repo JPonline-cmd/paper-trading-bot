@@ -6,16 +6,16 @@
       "pos": 0,
       "entry": null,
       "entry_time": null,
-      "last_bar": 1798794000,
+      "last_bar": 1798824600,
       "trades": 16,
       "wins": 8
     },
     "ETHUSD": {
       "equity": 54054.34784487247,
-      "pos": 0,
-      "entry": null,
-      "entry_time": null,
-      "last_bar": 1798794000,
+      "pos": 1,
+      "entry": 1619.1737699999999,
+      "entry_time": 1798801200,
+      "last_bar": 1798824600,
       "trades": 12,
       "wins": 5
     }
