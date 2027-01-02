@@ -714,3 +714,7 @@
 [2027-01-01 23:36:22] ETHUSD: ENTER LONG @ 1,619.17  (paper, Rs 56,033)
 [2027-01-01 23:36:22] BTCUSD: price 49,160.5 | 4H trend SIDEWAYS | no position | RSI 46 | equity Rs 46,083 (-7.83%) | trades 16, wins 8 || ETHUSD: price 1,618.3 | 4H trend UP | LONG from 1,619.2 | RSI 57 | equity Rs 55,935 (+11.87%) | trades 12, wins 6
 [2027-01-01 23:36:22] TOTAL paper equity Rs 102,019 on Rs 100,000 (+2.02%)
+[2027-01-02 05:33:16] Paper bot 2 (RSI exit) started (paper since 2026-10-26 08:30 IST). Markets: BTCUSD, ETHUSD. NO real orders.
+[2027-01-02 05:33:18] ETHUSD: EXIT LONG @ 1,570.69  (-3.09%, Rs -1,734)  equity Rs 54,299  [EMA20 crossed below EMA50]
+[2027-01-02 05:33:18] BTCUSD: price 47,259.5 | 4H trend SIDEWAYS | no position | RSI 23 | equity Rs 46,083 (-7.83%) | trades 16, wins 8 || ETHUSD: price 1,544.8 | 4H trend SIDEWAYS | no position | RSI 23 | equity Rs 54,299 (+8.60%) | trades 13, wins 6
+[2027-01-02 05:33:18] TOTAL paper equity Rs 100,382 on Rs 100,000 (+0.38%)
